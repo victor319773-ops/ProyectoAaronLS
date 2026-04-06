@@ -1,0 +1,66 @@
+/* Estilos básicos para recuperar el diseño */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f4;
+}
+
+#header {
+    background-color: #15161D; /* Color oscuro del encabezado */
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+#navigation {
+    background-color: #FFF;
+    border-bottom: 2px solid #E4E7ED;
+    border-top: 3px solid #D10024; /* Línea roja de la plantilla */
+}
+
+.primary-btn {
+    background-color: #D10024;
+    color: #FFF;
+    border-radius: 40px;
+    padding: 10px 30px;
+    border: none;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.order-details {
+    position: relative;
+    padding: 30px;
+    border: 1px solid #E4E7ED;
+    background-color: #FFF;
+    margin-top: 30px;
+}
+/* Esto controla la ventana flotante (Modal) */
+.modalDialog {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0,0,0,0.8); /* Fondo oscuro transparente */
+    z-index: 99999;
+    opacity: 0; /* Invisible por defecto */
+    pointer-events: none; /* <--- CLAVE: Permite hacer clic al login que está atrás */
+    transition: opacity 400ms ease-in;
+    display: flex; /* Ayuda a centrar el contenido */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Cuando el modal se activa (al dar clic en el enlace) */
+.modalDialog:target {
+    opacity: 1;
+    pointer-events: auto; /* Bloquea el login solo cuando el modal es visible */
+}
+
+/* La cajita blanca del mensaje dentro del modal */
+#contenidomod {
+    width: 200px;
+    position: relative;
+    padding: 20px;
+    background: #fff;
+    border-radius: 0px;
+}
